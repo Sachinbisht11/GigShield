@@ -1,0 +1,29 @@
+# dependencies
+node_modules/
+Backend/node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+
+# Native build files
+android/.gradle/
+android/build/
+
+# debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# macOS
+.DS_Store
+
+# env
+.env*
+
+# python
+ml/__pycache__/
+
+# vscode
+.vscode
